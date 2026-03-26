@@ -1,0 +1,33 @@
+# dependencies
+node_modules/
+
+# env files (VERY IMPORTANT 🔥)
+.env
+
+# logs
+logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# build files
+dist/
+build/
+
+# Vite files
+.vite/
+
+# coverage
+coverage/
+
+# IDE files
+.vscode/
+.idea/
+
+# optional
+.env.local
+.env.development
+.env.production
